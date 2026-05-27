@@ -1,0 +1,336 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
+<title>Sowaka - Reimbursements</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#584239",
+                    "surface-variant": "#f5ded7",
+                    "surface-container": "#ffe9e4",
+                    "primary-container": "#c84e27",
+                    "outline-variant": "#e0c0b7",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-high": "#fbe3dd",
+                    "primary-fixed-dim": "#ffb59f",
+                    "on-secondary-fixed": "#1c1c19",
+                    "background": "#fff8f6",
+                    "secondary": "#605e5b",
+                    "tertiary-container": "#8a7066",
+                    "primary-fixed": "#ffdbd1",
+                    "on-tertiary-container": "#fffeff",
+                    "tertiary": "#70584f",
+                    "on-secondary-fixed-variant": "#484743",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#862300",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#f5ded7",
+                    "secondary-container": "#e6e2dd",
+                    "inverse-surface": "#3b2d29",
+                    "surface": "#fff8f6",
+                    "secondary-fixed": "#e6e2dd",
+                    "surface-bright": "#fff8f6",
+                    "tertiary-fixed": "#fddbd0",
+                    "surface-dim": "#ecd5cf",
+                    "inverse-primary": "#ffb59f",
+                    "on-tertiary-fixed": "#291710",
+                    "on-primary-container": "#fffdff",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#58423b",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-surface": "#251915",
+                    "on-background": "#251915",
+                    "inverse-on-surface": "#ffede8",
+                    "surface-container-low": "#fff1ed",
+                    "outline": "#8c716a",
+                    "on-primary-fixed": "#3a0a00",
+                    "surface-tint": "#a93812",
+                    "secondary-fixed-dim": "#c9c6c1",
+                    "on-secondary-container": "#666460",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#e0c0b4",
+                    "primary": "#a73610"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "sm": "8px",
+                    "xl": "32px",
+                    "unit": "4px",
+                    "container-margin": "20px",
+                    "md": "16px",
+                    "lg": "24px",
+                    "gutter": "12px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "body-md": ["Manrope"],
+                    "body-lg": ["Manrope"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "title-md": ["Manrope"],
+                    "label-sm": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-lg": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "title-md": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            user-select: none;
+        }
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+<style>
+            @keyframes ripple {
+                to {
+                    transform: scale(300);
+                    opacity: 0;
+                }
+            }
+        </style><style>
+            @keyframes ripple {
+                to {
+                    transform: scale(300);
+                    opacity: 0;
+                }
+            }
+        </style><style>
+            @keyframes ripple {
+                to {
+                    transform: scale(300);
+                    opacity: 0;
+                }
+            }
+        </style></head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-sm h-16">
+<div class="flex items-center justify-between px-container-margin h-full w-full max-w-7xl mx-auto">
+<button class="active:scale-95 transition-transform text-on-surface-variant" onclick="history.back()">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary">Reimbursements</h1>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="A professional headshot of a friendly business person in a bright, modern office setting. The lighting is soft and natural, emphasizing a warm and approachable professional identity. The aesthetic is clean and minimalist, aligning with a high-end workplace productivity app's visual language." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRAp0u8s0sSea7LkF-KV1UkR4KMRQswyRDXDAB8SnvcQ65xUVoz-Re4WevPM2meILY0SJYtLCClRs93sHY4Yi228s7eApnKmGrsKOWaFp8WXyKPrSSnHe2Bf0WqkutJsYKEZzMthwGHsHP-JoyrhZbP2mTbc2X5tl8KETTffTalsorGo7aLhNysWVPtJwEvNPa6BZNZIQOXOkkgr1c7Etvo5gRTWSxckbPfZUpr1HYB_RtM8mNTz1Xjf8g-4UdhV0r5myEUMElcrb5">
+</div>
+</div>
+</header>
+<main class="pt-24 px-container-margin max-w-2xl mx-auto">
+<!-- Hero Action: Upload Bill -->
+<section class="mb-8">
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-primary-container rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-1000 group-hover:duration-200"></div>
+<button class="relative w-full bg-white dark:bg-surface-container rounded-2xl p-6 shadow-[0_4px_20px_rgba(45,27,20,0.08)] flex items-center gap-4 active:scale-[0.98] transition-all overflow-hidden">
+<div class="bg-primary-fixed text-on-primary-fixed-variant w-14 h-14 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[32px]">add_a_photo</span>
+</div>
+<div class="text-left">
+<h2 class="font-title-md text-title-md text-on-surface">Upload Bill</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Snap or select a file to start a claim</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-on-surface-variant">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Stats Overview (Minimal Bento) -->
+<section class="grid grid-cols-2 gap-4 mb-8">
+<div class="bg-surface-container-low p-4 rounded-2xl shadow-sm border border-outline-variant/30">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Total Pending</p>
+<p class="font-headline-lg-mobile text-headline-lg-mobile text-primary">₹1,240.50</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-2xl shadow-sm border border-outline-variant/30">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Paid This Month</p>
+<p class="font-headline-lg-mobile text-headline-lg-mobile text-tertiary">₹450.00</p>
+</div>
+</section>
+<!-- Main Content: Reimbursement List -->
+<section>
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-title-md text-title-md text-on-surface">Recent Claims</h3>
+<button class="text-primary font-label-sm text-label-sm flex items-center gap-1">
+                    Filter <span class="material-symbols-outlined text-[18px]">filter_list</span>
+</button>
+</div>
+<div class="space-y-4">
+<!-- Claim Card: Approved -->
+<div class="bg-white p-4 rounded-2xl shadow-[0_4px_20px_rgba(45,27,20,0.08)] border border-transparent hover:border-outline-variant/50 transition-all active:scale-[0.99]">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-variant flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">directions_car</span>
+</div>
+<div>
+<h4 class="font-title-md text-body-lg text-on-surface">Travel to Client Site</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Oct 24, 2023</p>
+</div>
+</div>
+<span class="font-title-md text-body-lg text-on-surface">₹84.20</span>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="px-3 py-1 bg-green-50 text-green-700 text-label-sm font-label-sm rounded-full border border-green-100 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Approved
+                        </span>
+<span class="text-on-surface-variant font-label-sm text-[11px]">Ref: #SR-8821</span>
+</div>
+</div>
+<!-- Claim Card: Pending -->
+<div class="bg-white p-4 rounded-2xl shadow-[0_4px_20px_rgba(45,27,20,0.08)] border border-transparent hover:border-outline-variant/50 transition-all active:scale-[0.99]">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-variant flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<div>
+<h4 class="font-title-md text-body-lg text-on-surface">Team Working Lunch</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Oct 26, 2023</p>
+</div>
+</div>
+<span class="font-title-md text-body-lg text-on-surface">₹156.00</span>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="px-3 py-1 bg-orange-50 text-orange-700 text-label-sm font-label-sm rounded-full border border-orange-100 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span> Pending
+                        </span>
+<span class="text-on-surface-variant font-label-sm text-[11px]">Ref: #SR-9012</span>
+</div>
+</div>
+<!-- Claim Card: Internet (Pending) -->
+<div class="bg-white p-4 rounded-2xl shadow-[0_4px_20px_rgba(45,27,20,0.08)] border border-transparent hover:border-outline-variant/50 transition-all active:scale-[0.99]">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-variant flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">wifi</span>
+</div>
+<div>
+<h4 class="font-title-md text-body-lg text-on-surface">Monthly Internet Stipend</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Oct 01, 2023</p>
+</div>
+</div>
+<span class="font-title-md text-body-lg text-on-surface">₹50.00</span>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="px-3 py-1 bg-orange-50 text-orange-700 text-label-sm font-label-sm rounded-full border border-orange-100 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span> Pending
+                        </span>
+<span class="text-on-surface-variant font-label-sm text-[11px]">Ref: #SR-8120</span>
+</div>
+</div>
+<!-- Claim Card: Rejected -->
+<div class="bg-white p-4 rounded-2xl shadow-[0_4px_20px_rgba(45,27,20,0.08)] border border-transparent hover:border-outline-variant/50 transition-all active:scale-[0.99]">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-variant flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">shopping_bag</span>
+</div>
+<div>
+<h4 class="font-title-md text-body-lg text-on-surface">Office Supplies</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Sep 15, 2023</p>
+</div>
+</div>
+<span class="font-title-md text-body-lg text-on-surface">₹24.99</span>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="px-3 py-1 bg-red-50 text-red-700 text-label-sm font-label-sm rounded-full border border-red-100 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">cancel</span> Rejected
+                        </span>
+<button class="text-primary font-label-sm text-[11px] underline">View Reason</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-xl flex justify-around items-center px-2 py-3 pb-safe shadow-[0_-8px_24px_rgba(200,78,39,0.15)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1 hover:bg-surface-variant/50 rounded-full transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dynamic_feed">dynamic_feed</span>
+<span class="font-label-sm text-label-sm">Feed</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1 hover:bg-surface-variant/50 rounded-full transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="hail">hail</span>
+<span class="font-label-sm text-label-sm">Onboarding</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1 hover:bg-surface-variant/50 rounded-full transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+<span class="font-label-sm text-label-sm">Growth</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1 hover:bg-surface-variant/50 rounded-full transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="sensors">sensors</span>
+<span class="font-label-sm text-label-sm">Live</span>
+</a>
+
+</nav>
+<!-- Floating Action Button (Supressed for this detail screen as per instructions, 
+         but technically My Desk is active and user might need a "Quick Reimbursement" shortcut. 
+         Instruction says suppress on Detail/Transactional screens. This is a list/management screen. 
+         Keeping it hidden to prioritize content.) -->
+<script>
+        // Micro-interaction for feedback
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const rect = this.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                let ripple = document.createElement('span');
+                ripple.style.position = 'absolute';
+                ripple.style.left = `${x}px`;
+                ripple.style.top = `${y}px`;
+                ripple.style.width = '1px';
+                ripple.style.height = '1px';
+                ripple.style.background = 'rgba(167, 54, 16, 0.1)';
+                ripple.style.borderRadius = '50%';
+                ripple.style.transform = 'scale(0)';
+                ripple.style.animation = 'ripple 0.6s linear';
+                ripple.style.pointerEvents = 'none';
+                
+                this.appendChild(ripple);
+                setTimeout(() => ripple.remove(), 600);
+            });
+        });
+
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes ripple {
+                to {
+                    transform: scale(300);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+
+</body></html>

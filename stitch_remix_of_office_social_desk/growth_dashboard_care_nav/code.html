@@ -1,0 +1,364 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head></head><body class="font-body-md text-on-surface antialiased"><svg aria-hidden="true" class="inline-defs-container" style="position:absolute;width:0;height:0;overflow:hidden"></svg>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
+<title>Growth | Sowaka</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#ffe9e4",
+                    "tertiary-fixed-dim": "#e0c0b4",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed": "#e6e2dd",
+                    "tertiary-container": "#8a7066",
+                    "on-secondary-fixed-variant": "#484743",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#3b2d29",
+                    "secondary-fixed-dim": "#c9c6c1",
+                    "on-surface": "#251915",
+                    "surface-container-low": "#fff1ed",
+                    "secondary": "#605e5b",
+                    "inverse-on-surface": "#ffede8",
+                    "on-tertiary-fixed-variant": "#584239",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#fff8f6",
+                    "primary-fixed": "#ffdbd1",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#fddbd0",
+                    "on-secondary-container": "#666460",
+                    "tertiary": "#70584f",
+                    "on-primary-container": "#fffdff",
+                    "surface-tint": "#a93812",
+                    "surface-container-highest": "#f5ded7",
+                    "secondary-container": "#e6e2dd",
+                    "on-surface-variant": "#58423b",
+                    "inverse-primary": "#ffb59f",
+                    "on-primary-fixed-variant": "#862300",
+                    "outline-variant": "#e0c0b7",
+                    "surface-dim": "#ecd5cf",
+                    "on-tertiary-container": "#fffeff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#3a0a00",
+                    "primary-fixed-dim": "#ffb59f",
+                    "on-secondary-fixed": "#1c1c19",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#c84e27",
+                    "on-tertiary": "#ffffff",
+                    "background": "#fff8f6",
+                    "surface-container-high": "#fbe3dd",
+                    "primary": "#a73610",
+                    "surface": "#fff8f6",
+                    "on-tertiary-fixed": "#291710",
+                    "error": "#ba1a1a",
+                    "on-background": "#251915",
+                    "surface-variant": "#f5ded7",
+                    "outline": "#8c716a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "gutter": "12px",
+                    "lg": "24px",
+                    "container-margin": "20px",
+                    "xl": "32px",
+                    "md": "16px",
+                    "unit": "4px",
+                    "sm": "8px"
+            },
+            "fontFamily": {
+                    "body-md": ["Manrope"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "label-sm": ["Manrope"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "body-lg": ["Manrope"],
+                    "title-md": ["Manrope"]
+            },
+            "fontSize": {
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-lg": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "title-md": ["18px", {"lineHeight": "24px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fff8f6;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .graph-line {
+            stroke-dasharray: 1000;
+            stroke-dashoffset: 1000;
+            animation: dash 3s ease-out forwards;
+        }
+        @keyframes dash {
+            to { stroke-dashoffset: 0; }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+
+
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl flex justify-between items-center px-container-margin py-md">
+<div class="flex items-center gap-3">
+<img alt="Ananya Profile" class="w-10 h-10 rounded-full object-cover ring-2 ring-primary-container/20" data-alt="A professional yet warm portrait of a woman named Ananya in a brightly lit, modern home office setting. The lighting is soft and golden, reflecting a light-mode aesthetic. The background is a soft-focus blur of wooden bookshelves and indoor plants, maintaining the warm earth narrative of the brand. She has a friendly, confident expression, perfectly capturing the Sowaka user identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCT-DIth92ZYoolVh49LbIpqUgemB4sFspYO9DVJa8FJttkYBakP04VZAvhhxblx2iQ9Y5TSnuI8NtP3RAvmVeFpgmPhhhv07fp3ABCxwC7X_EpsLOJxRhuA8tBJIcCjEa8SIPsfHYZYnP2y2B-dXxFIR12tjfoF6eKYdoy-1kxK5_e38zG9K19otJCEcQqvvoid_9IGsA1vJF8b9kGb839C-ZnQsSPMccU9AW58PbfAGbVsT24nt3T0Hl28Kwdap4j3BZfFcTVXTkS">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Growth</h1>
+</div>
+<button class="active:scale-95 transition-transform p-2 hover:bg-surface-container-low rounded-full">
+<span class="material-symbols-outlined text-primary">settings</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-[80px] pb-32 px-container-margin max-w-2xl mx-auto space-y-lg">
+<!-- Welcome Section -->
+<section class="py-2">
+<h2 class="font-title-md text-title-md text-on-surface-variant">Hello, Ananya</h2>
+<p class="font-body-md text-body-md text-secondary">Here's your growth trajectory for this month.</p>
+</section>
+<!-- Performance Score Card -->
+<section class="bg-surface-container-lowest rounded-xl p-md shadow-[0_4px_20px_rgba(45,27,20,0.08)] border border-surface-container">
+<div class="flex justify-between items-start mb-lg">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Monthly Performance</span>
+<div class="flex items-baseline gap-xs">
+<span class="font-display-lg text-display-lg text-primary">4.2</span>
+<span class="font-title-md text-title-md text-outline">/ 5</span>
+</div>
+</div>
+<div class="bg-primary-container/10 text-primary px-sm py-xs rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+<span class="font-label-sm text-label-sm">+12%</span>
+</div>
+</div>
+<!-- Mini Trend Line Graph -->
+<div class="h-24 w-full relative">
+<svg class="w-full h-full" viewBox="0 0 400 100">
+<path class="graph-line" d="M0,80 Q50,75 100,60 T200,45 T300,30 T400,10" fill="none" stroke="url(#gradient)" stroke-linecap="round" stroke-width="4"></path>
+<defs>
+<linearGradient id="gradient" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" style="stop-color:rgba(167, 54, 16, 0.2)"></stop>
+<stop offset="100%" style="stop-color:rgba(167, 54, 16, 1)"></stop>
+</linearGradient>
+</defs>
+<circle class="fill-primary" cx="100" cy="60" r="4"></circle>
+<circle class="fill-primary" cx="200" cy="45" r="4"></circle>
+<circle class="fill-primary" cx="300" cy="30" r="4"></circle>
+<circle class="fill-primary" cx="400" cy="10" r="6"></circle>
+</svg>
+<div class="flex justify-between mt-2 px-1">
+<span class="font-label-sm text-label-sm text-outline">Feb</span>
+<span class="font-label-sm text-label-sm text-outline">Mar</span>
+<span class="font-label-sm text-label-sm text-outline">Apr</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">May</span>
+</div>
+</div>
+</section><!-- Your KRAs -->
+<section class="space-y-sm">
+<h3 class="font-title-md text-title-md text-on-surface">Your KRAs</h3>
+<div class="space-y-md">
+<!-- KRA 1 -->
+<div class="bg-surface-container-low p-md rounded-xl border border-surface-container/50 space-y-2">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-on-surface-variant font-semibold">Product Design Excellence</span>
+<span class="font-label-sm text-primary font-bold">85%</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 85%"></div>
+</div>
+</div>
+<!-- KRA 2 -->
+<div class="bg-surface-container-low p-md rounded-xl border border-surface-container/50 space-y-2">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-on-surface-variant font-semibold">Cross-functional Collaboration</span>
+<span class="font-label-sm text-primary font-bold">60%</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 60%"></div>
+</div>
+</div>
+<!-- KRA 3 -->
+<div class="bg-surface-container-low p-md rounded-xl border border-surface-container/50 space-y-2">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-on-surface-variant font-semibold">Mentorship &amp; Growth</span>
+<span class="font-label-sm text-primary font-bold">40%</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 40%"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Meetup -->
+<section class="space-y-sm">
+<h3 class="font-title-md text-title-md text-on-surface">Upcoming Meetup</h3>
+<div class="bg-surface-container-low p-md rounded-xl flex items-center gap-md border border-surface-container/50">
+<div class="w-12 h-12 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">event_available</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<p class="font-body-lg text-on-surface font-semibold">Monthly Review with Sarah</p>
+<span class="font-label-sm text-primary bg-primary-container/10 px-2 py-0.5 rounded-full">Manager</span>
+</div>
+<div class="flex items-center gap-3 mt-1 text-secondary font-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span class="">June 12, 2024</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span class="">10:30 AM</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Notes from Previous 1:1 -->
+<section class="space-y-md">
+<h3 class="font-title-md text-title-md text-on-surface flex"><div class="flex justify-between items-center w-full">
+<span class="">Notes from Previous 1:1</span>
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center p-1 hover:bg-surface-container-highest rounded-full transition-colors active:scale-90">
+<span class="material-symbols-outlined text-[20px] text-secondary">chevron_left</span>
+</button>
+<span class="font-label-sm text-secondary">May 15, 2024</span>
+<button class="flex items-center justify-center p-1 hover:bg-surface-container-highest rounded-full transition-colors active:scale-90">
+<span class="material-symbols-outlined text-[20px] text-secondary">chevron_right</span>
+</button>
+</div>
+</div></h3>
+<div class="bg-surface-container-high/40 p-md rounded-xl border border-surface-container space-y-md">
+<div class="grid grid-cols-1 gap-sm">
+<!-- Parameter 1 -->
+<div class="flex justify-between items-center py-1">
+<span class="font-body-md text-on-surface-variant">Craft</span>
+<div class="flex items-center gap-2">
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+</div>
+<span class="font-label-sm text-primary w-6 text-right font-bold">4.0</span>
+</div>
+</div>
+<hr class="border-surface-container">
+<!-- Parameter 2 -->
+<div class="flex justify-between items-center py-1">
+<span class="font-body-md text-on-surface-variant">Velocity</span>
+<div class="flex items-center gap-2">
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="font-label-sm text-primary w-6 text-right font-bold">4.5</span>
+</div>
+</div>
+<hr class="border-surface-container">
+<!-- Parameter 3 -->
+<div class="flex justify-between items-center py-1">
+<span class="font-body-md text-on-surface-variant">Communication</span>
+<div class="flex items-center gap-2">
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+</div>
+<span class="font-label-sm text-primary w-6 text-right font-bold">4.0</span>
+</div>
+</div>
+<hr class="border-surface-container">
+<!-- Parameter 4 -->
+<div class="flex justify-between items-center py-1">
+<span class="font-body-md text-on-surface-variant">Ownership</span>
+<div class="flex items-center gap-2">
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-primary w-6 text-right font-bold">5.0</span>
+</div>
+</div>
+<hr class="border-surface-container">
+<!-- Parameter 5 -->
+<div class="flex justify-between items-center py-1">
+<span class="font-body-md text-on-surface-variant">Leadership</span>
+<div class="flex items-center gap-2">
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+</div>
+<span class="font-label-sm text-primary w-6 text-right font-bold">3.5</span>
+</div>
+</div>
+</div>
+<p class="font-body-md text-secondary italic pt-2 border-t border-surface-container/50">"Ananya continues to show exceptional ownership of her work. We discussed focusing on leadership skills in the upcoming quarter to prepare for more senior responsibilities."</p>
+</div>
+</section>
+</main>
+<!-- FAB: Add Entry -->
+<button class="fixed bottom-24 right-container-margin w-14 h-14 bg-primary text-white rounded-full shadow-lg flex items-center justify-center active:scale-90 transition-all z-40">
+<span class="material-symbols-outlined text-[32px]">add</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-xl flex justify-around items-center px-2 py-3 pb-safe shadow-[0_-8px_24px_rgba(200,78,39,0.15)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1 hover:bg-surface-variant/50 rounded-full transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dynamic_feed">dynamic_feed</span>
+<span class="font-label-sm text-label-sm">Feed</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1 hover:bg-surface-variant/50 rounded-full transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="hail">hail</span>
+<span class="font-label-sm text-label-sm">Onboarding</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 active:scale-90 transition-all duration-200 shadow-sm" href="#">
+<span class="material-symbols-outlined" data-icon="trending_up" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+<span class="font-label-sm text-label-sm">Growth</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1 hover:bg-surface-variant/50 rounded-full transition-all duration-200" href="#"><span class="material-symbols-outlined" data-icon="favorite">favorite</span><span class="font-label-sm text-label-sm">Care</span></a>
+</nav>
+
+
+
+
+
+
+</body></html>

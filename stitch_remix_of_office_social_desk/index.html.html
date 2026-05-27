@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sowaka Project Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <style>
+        :root {
+            --surface: #fff8f6;
+            --primary: #c84e27;
+            --on-surface: #2d1b14;
+            --surface-container: #fff1ed;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--surface);
+            color: var(--on-surface);
+        }
+    </style>
+</head>
+<body class="min-h-screen p-6 md:p-12">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-12 text-center md:text-left">
+            <h1 class="text-4xl font-bold text-[#c84e27] mb-2">Sowaka</h1>
+            <p class="text-lg text-[#5a4035]">Project Design Hub & Screen Navigation</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Feed -->
+            <a href="feed/index.html" class="group bg-[#fff1ed] p-6 rounded-2xl border border-[#ecd5cf] hover:border-[#c84e27] transition-all duration-300 hover:shadow-lg">
+                <div class="flex items-center gap-4 mb-3">
+                    <span class="material-icons-outlined text-[#c84e27]">dynamic_feed</span>
+                    <h3 class="text-xl font-semibold">Feed</h3>
+                </div>
+                <p class="text-sm text-[#5a4035]/80">Scrollable and Tinder-style workplace social feeds.</p>
+            </a>
+
+            <!-- Onboarding -->
+            <a href="onboarding/index.html" class="group bg-[#fff1ed] p-6 rounded-2xl border border-[#ecd5cf] hover:border-[#c84e27] transition-all duration-300 hover:shadow-lg">
+                <div class="flex items-center gap-4 mb-3">
+                    <span class="material-icons-outlined text-[#c84e27]">hail</span>
+                    <h3 class="text-xl font-semibold">Onboarding</h3>
+                </div>
+                <p class="text-sm text-[#5a4035]/80">90-day journey timeline and welcome checklists.</p>
+            </a>
+
+            <!-- Growth -->
+            <a href="growth/index.html" class="group bg-[#fff1ed] p-6 rounded-2xl border border-[#ecd5cf] hover:border-[#c84e27] transition-all duration-300 hover:shadow-lg">
+                <div class="flex items-center gap-4 mb-3">
+                    <span class="material-icons-outlined text-[#c84e27]">trending_up</span>
+                    <h3 class="text-xl font-semibold">Growth</h3>
+                </div>
+                <p class="text-sm text-[#5a4035]/80">Performance tracking, KRAs, and manager 1:1 notes.</p>
+            </a>
+
+            <!-- Care Hub -->
+            <a href="care_hub/index.html" class="group bg-[#fff1ed] p-6 rounded-2xl border border-[#ecd5cf] hover:border-[#c84e27] transition-all duration-300 hover:shadow-lg">
+                <div class="flex items-center gap-4 mb-3">
+                    <span class="material-icons-outlined text-[#c84e27]">favorite</span>
+                    <h3 class="text-xl font-semibold">Care Hub</h3>
+                </div>
+                <p class="text-sm text-[#5a4035]/80">Wellness surveys, step challenges, and community activities.</p>
+            </a>
+
+            <!-- Profile -->
+            <a href="profile/index.html" class="group bg-[#fff1ed] p-6 rounded-2xl border border-[#ecd5cf] hover:border-[#c84e27] transition-all duration-300 hover:shadow-lg">
+                <div class="flex items-center gap-4 mb-3">
+                    <span class="material-icons-outlined text-[#c84e27]">person</span>
+                    <h3 class="text-xl font-semibold">Profile</h3>
+                </div>
+                <p class="text-sm text-[#5a4035]/80">Employee profile with recognitions and trophy desk.</p>
+            </a>
+
+            <!-- Company -->
+            <a href="company/index.html" class="group bg-[#fff1ed] p-6 rounded-2xl border border-[#ecd5cf] hover:border-[#c84e27] transition-all duration-300 hover:shadow-lg">
+                <div class="flex items-center gap-4 mb-3">
+                    <span class="material-icons-outlined text-[#c84e27]">business</span>
+                    <h3 class="text-xl font-semibold">Company</h3>
+                </div>
+                <p class="text-sm text-[#5a4035]/80">Mission, vision, and organizational chart.</p>
+            </a>
+
+            <!-- Announcements -->
+            <a href="announcements/index.html" class="group bg-[#fff1ed] p-6 rounded-2xl border border-[#ecd5cf] hover:border-[#c84e27] transition-all duration-300 hover:shadow-lg">
+                <div class="flex items-center gap-4 mb-3">
+                    <span class="material-icons-outlined text-[#c84e27]">campaign</span>
+                    <h3 class="text-xl font-semibold">Announcements</h3>
+                </div>
+                <p class="text-sm text-[#5a4035]/80">Corporate updates and policy changes.</p>
+            </a>
+
+            <!-- Downloads -->
+            <a href="downloads/index.html" class="group bg-[#fff1ed] p-6 rounded-2xl border border-[#ecd5cf] hover:border-[#c84e27] transition-all duration-300 hover:shadow-lg">
+                <div class="flex items-center gap-4 mb-3">
+                    <span class="material-icons-outlined text-[#c84e27]">file_download</span>
+                    <h3 class="text-xl font-semibold">Downloads</h3>
+                </div>
+                <p class="text-sm text-[#5a4035]/80">Salary slips, offer letters, and appraisal documents.</p>
+            </a>
+
+            <!-- Reimbursements -->
+            <a href="reimbursements/index.html" class="group bg-[#fff1ed] p-6 rounded-2xl border border-[#ecd5cf] hover:border-[#c84e27] transition-all duration-300 hover:shadow-lg">
+                <div class="flex items-center gap-4 mb-3">
+                    <span class="material-icons-outlined text-[#c84e27]">receipt_long</span>
+                    <h3 class="text-xl font-semibold">Reimbursements</h3>
+                </div>
+                <p class="text-sm text-[#5a4035]/80">Expense claims and status tracking.</p>
+            </a>
+        </div>
+
+        <footer class="mt-20 pt-8 border-t border-[#ecd5cf] text-center text-sm text-[#5a4035]/60">
+            <p>&copy; 2024 Sowaka. Internal Design Review.</p>
+        </footer>
+    </div>
+</body>
+</html>

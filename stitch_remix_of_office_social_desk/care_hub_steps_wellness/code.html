@@ -1,0 +1,312 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Care Hub - Wellness &amp; Growth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1;
+        }
+        body {
+            background-color: #fff8f6;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #e0c0b7;
+            border-radius: 10px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-surface": "#3b2d29",
+                      "inverse-on-surface": "#ffede8",
+                      "secondary": "#605e5b",
+                      "on-tertiary-fixed": "#291710",
+                      "tertiary-fixed": "#fddbd0",
+                      "on-primary-container": "#fffdff",
+                      "surface-container-low": "#fff1ed",
+                      "surface-bright": "#fff8f6",
+                      "on-error": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#c9c6c1",
+                      "tertiary-container": "#8a7066",
+                      "on-primary": "#ffffff",
+                      "surface-dim": "#ecd5cf",
+                      "on-primary-fixed-variant": "#862300",
+                      "on-primary-fixed": "#3a0a00",
+                      "surface-tint": "#a93812",
+                      "on-tertiary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "primary": "#a73610",
+                      "on-tertiary-container": "#fffeff",
+                      "tertiary": "#70584f",
+                      "primary-fixed-dim": "#ffb59f",
+                      "background": "#fff8f6",
+                      "tertiary-fixed-dim": "#e0c0b4",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#584239",
+                      "on-secondary-fixed-variant": "#484743",
+                      "on-secondary": "#ffffff",
+                      "surface-container-high": "#fbe3dd",
+                      "on-surface": "#251915",
+                      "surface-container": "#ffe9e4",
+                      "surface-container-highest": "#f5ded7",
+                      "on-background": "#251915",
+                      "on-secondary-fixed": "#1c1c19",
+                      "inverse-primary": "#ffb59f",
+                      "on-secondary-container": "#666460",
+                      "primary-fixed": "#ffdbd1",
+                      "outline": "#8c716a",
+                      "surface": "#fff8f6",
+                      "secondary-container": "#e6e2dd",
+                      "outline-variant": "#e0c0b7",
+                      "surface-variant": "#f5ded7",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-container": "#c84e27",
+                      "on-surface-variant": "#58423b",
+                      "secondary-fixed": "#e6e2dd"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "32px",
+                      "unit": "4px",
+                      "container-margin": "20px",
+                      "md": "16px",
+                      "sm": "8px",
+                      "lg": "24px",
+                      "gutter": "12px",
+                      "xs": "4px"
+              },
+              "fontFamily": {
+                      "title-md": ["Manrope"],
+                      "label-sm": ["Manrope"],
+                      "body-lg": ["Manrope"],
+                      "headline-lg-mobile": ["Plus Jakarta Sans"],
+                      "headline-lg": ["Plus Jakarta Sans"],
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "body-md": ["Manrope"]
+              },
+              "fontSize": {
+                      "title-md": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-lg": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                      "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 backdrop-blur-xl bg-surface-bright/80 dark:bg-inverse-surface/80 shadow-sm">
+<div class="flex items-center justify-between px-container-margin py-md">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container shadow-sm active:scale-95 transition-transform">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="A professional headshot of a smiling young woman with warm skin tones, set against a soft, sunlit office background. She has wavy dark hair and is wearing a cream-colored knit sweater, embodying a friendly and accessible workplace persona. The image is bright and airy with a slight golden hour glow." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvp9cfaHgLMs_XGCqa9CMhx1TJzrGdZPVNYSIUeajWNLPEwFnUusSzBZV75Nt1LbuzrnQ5IIwzJKV3TMAVMvoFUEAT4_W_z_tK05ugrB7H8PKsUg-AFd6wggDNZEi--oE8tMqjjaOJ0FIhtuXx5d4FDbKH_3MWPWzzQpo9sxgFpPDRP8hPL416xpXJ5yDfyPgFiHutyIxamQBIcElmfok38IMHSAAPrdXrY-pWA45n2OnJHfr6_Y_TaPepPB-6FHZzfSLSwyyijcbM">
+</div>
+<h1 class="font-display-lg text-headline-lg-mobile text-primary dark:text-inverse-primary tracking-tight">Care Hub</h1>
+</div>
+<button class="p-2 rounded-full hover:opacity-80 transition-opacity active:scale-95 text-on-surface dark:text-inverse-on-surface">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<main class="pb-32 pt-4 px-container-margin max-w-2xl mx-auto space-y-6">
+<!-- 1. Total Steps Section -->
+<section class="bg-surface-container rounded-3xl p-6 shadow-[0_4px_20px_rgba(45,27,20,0.08)] flex items-center justify-between border border-surface-container-high transition-all hover:shadow-md">
+<div class="space-y-2">
+<p class="font-label-sm text-on-surface-variant uppercase tracking-widest">Today's Activity</p>
+<h2 class="font-headline-lg text-primary">8,432 Total Steps</h2>
+<button class="mt-2 bg-primary text-on-primary px-4 py-2 rounded-full font-label-sm shadow-sm active:scale-95 transition-all">View Details</button>
+</div>
+<div class="relative w-24 h-24 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-surface-variant" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary-container" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="50" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">directions_run</span>
+</div>
+</div>
+</section>
+<!-- 2. Wellness Questionnaires -->
+<section class="space-y-6">
+<h3 class="font-title-md text-on-surface px-1">Weekly Check-in</h3>
+<!-- Q1 -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 shadow-[0_4px_20px_rgba(45,27,20,0.08)] border border-outline-variant space-y-4">
+<h4 class="font-title-md text-on-surface">Where do you feel you currently need the most support or focus?</h4>
+<div class="space-y-2">
+<label class="flex items-center p-4 rounded-2xl bg-surface-bright border border-outline-variant cursor-pointer active:scale-98 transition-all hover:bg-surface-container">
+<input checked="" class="w-5 h-5 text-primary focus:ring-primary border-outline-variant" name="support" type="radio">
+<span class="ml-3 font-body-md">Mental &amp; Emotional Wellbeing</span>
+</label>
+<label class="flex items-center p-4 rounded-2xl bg-surface-bright border border-outline-variant cursor-pointer active:scale-98 transition-all hover:bg-surface-container">
+<input class="w-5 h-5 text-primary focus:ring-primary border-outline-variant" name="support" type="radio">
+<span class="ml-3 font-body-md">Financial Planning/Health</span>
+</label>
+<label class="flex items-center p-4 rounded-2xl bg-surface-bright border border-outline-variant cursor-pointer active:scale-98 transition-all hover:bg-surface-container">
+<input class="w-5 h-5 text-primary focus:ring-primary border-outline-variant" name="support" type="radio">
+<span class="ml-3 font-body-md">Physical Fitness</span>
+</label>
+<label class="flex items-center p-4 rounded-2xl bg-surface-bright border border-outline-variant cursor-pointer active:scale-98 transition-all hover:bg-surface-container">
+<input class="w-5 h-5 text-primary focus:ring-primary border-outline-variant" name="support" type="radio">
+<span class="ml-3 font-body-md">Rest &amp; Sleep Quality</span>
+</label>
+<label class="flex items-center p-4 rounded-2xl bg-surface-bright border border-outline-variant cursor-pointer active:scale-98 transition-all hover:bg-surface-container">
+<input class="w-5 h-5 text-primary focus:ring-primary border-outline-variant" name="support" type="radio">
+<span class="ml-3 font-body-md">Hormonal Health</span>
+</label>
+</div>
+</div>
+<!-- Q2 -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 shadow-[0_4px_20px_rgba(45,27,20,0.08)] border border-outline-variant space-y-4">
+<h4 class="font-title-md text-on-surface">Which engagement and team-building activity would you look forward to next month?</h4>
+<div class="grid grid-cols-1 gap-3">
+<button class="flex items-center justify-between p-4 rounded-2xl border border-primary text-primary bg-primary-fixed hover:bg-primary-fixed-dim transition-colors text-left group">
+<span class="font-body-lg font-semibold">Creative Pottery</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</button>
+<button class="flex items-center justify-between p-4 rounded-2xl border border-outline-variant text-on-surface-variant bg-surface-bright hover:bg-surface-container transition-colors text-left">
+<span class="font-body-lg">Sound Healing &amp; Relaxation</span>
+<span class="material-symbols-outlined text-outline-variant">circle</span>
+</button>
+<button class="flex items-center justify-between p-4 rounded-2xl border border-outline-variant text-on-surface-variant bg-surface-bright hover:bg-surface-container transition-colors text-left">
+<span class="font-body-lg">Interactive Creative Arts</span>
+<span class="material-symbols-outlined text-outline-variant">circle</span>
+</button>
+</div>
+</div>
+<!-- Q3 -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 shadow-[0_4px_20px_rgba(45,27,20,0.08)] border border-outline-variant space-y-4">
+<h4 class="font-title-md text-on-surface">Which area holds the key to unlocking your highest potential?</h4>
+<div class="space-y-3">
+<label class="block p-4 rounded-2xl border border-outline-variant bg-surface-bright hover:shadow-sm transition-shadow">
+<div class="flex items-center gap-3">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox">
+<span class="font-body-md">AI &amp; Technical Upskilling</span>
+</div>
+</label>
+<label class="block p-4 rounded-2xl border border-outline-variant bg-surface-bright hover:shadow-sm transition-shadow">
+<div class="flex items-center gap-3">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox">
+<span class="font-body-md">Effective Communication</span>
+</div>
+</label>
+<label class="block p-4 rounded-2xl border border-outline-variant bg-surface-bright hover:shadow-sm transition-shadow">
+<div class="flex items-center gap-3">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox">
+<span class="font-body-md">Leadership Development</span>
+</div>
+</label>
+</div>
+</div>
+</section>
+<!-- 3. Glimpse from Past Sessions -->
+<section class="space-y-4">
+<h3 class="font-title-md text-on-surface px-1">Glimpse from Past Sessions</h3>
+<div class="overflow-hidden rounded-3xl bg-surface-container-lowest border border-outline-variant shadow-[0_4px_20px_rgba(45,27,20,0.08)]">
+<div class="relative aspect-[4/3] w-full group overflow-hidden">
+<img alt="Pottery Workshop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7400gTW951hJsh3OuhPd-7QQbgU3pjjjY2pF_TNWyukradRdg2kOZONSDPV441-XnyGyGPoqAPV7OQW0Si4rE3zahh3eAMIuW5g7HrCRZ--kkHDw9J7Gx8fHXbb74CImPTdQKMIUuSKsGgMGZq2F6H7StpNz2O5kaTSGLOJKmiB56dyiakFDwDRvFH9MrAFft6srIjQDl4M-El6Rf6FAuCqSPPrgzKjWc5s_RlyqaJpUSm7-8qnhcIUpvVEIo2JwF9U6jceE_py8h">
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-primary/90 text-on-primary text-xs font-bold rounded-full uppercase tracking-tighter">Event Highlights</span>
+</div>
+</div>
+<div class="p-5 space-y-2">
+<p class="font-body-lg text-on-surface-variant italic">"A morning of tactile meditation and community building at our recent Pottery Workshop. Seeing the team unplug and create was truly inspiring."</p>
+<div class="flex items-center gap-4 pt-2">
+<button class="flex items-center gap-1 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+<span class="text-xs font-semibold">24</span>
+</button>
+<button class="flex items-center gap-1 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">chat_bubble</span>
+<span class="text-xs font-semibold">8</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. RSVP Section -->
+<section class="bg-primary text-on-primary rounded-3xl p-8 shadow-[0_8px_24px_rgba(200,78,39,0.15)] relative overflow-hidden group">
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-primary-container rounded-full opacity-20 transition-transform duration-1000 group-hover:scale-110"></div>
+<div class="relative z-10 space-y-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined">event</span>
+<p class="font-label-sm uppercase tracking-widest text-on-primary/80">Coming Soon</p>
+</div>
+<div>
+<h2 class="font-headline-lg text-white">Next Session: Sound Healing</h2>
+<p class="font-body-md opacity-90 mt-1">Join us for a restorative acoustic experience to reset your nervous system.</p>
+</div>
+<div class="flex items-center justify-between pt-4">
+<div class="flex flex-col">
+<span class="text-xs opacity-70">DATE</span>
+<span class="font-title-md">July 15th, 2024</span>
+</div>
+<button class="bg-surface-bright text-primary font-bold px-6 py-3 rounded-full shadow-lg hover:bg-white active:scale-95 transition-all">Count Me In</button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-surface-container/80 backdrop-blur-20 shadow-[0_-8px_24px_rgba(200,78,39,0.15)] rounded-t-xl px-4 py-2 pb-8 flex justify-around items-center">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-secondary-container/20 transition-all duration-300 rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined">rss_feed</span>
+<span class="font-label-sm text-label-sm">Feed</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-secondary-container/20 transition-all duration-300 rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined">hail</span>
+<span class="font-label-sm text-label-sm">Onboarding</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-secondary-container/20 transition-all duration-300 rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined">trending_up</span>
+<span class="font-label-sm text-label-sm">Growth</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 active-nav scale-105" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-sm text-label-sm">Care</span>
+</a>
+</nav>
+<script>
+        // Simple interactivity for the radio-style buttons
+        document.querySelectorAll('label').forEach(label => {
+            label.addEventListener('click', function() {
+                // Add a small bounce effect when clicked
+                this.classList.add('scale-95');
+                setTimeout(() => this.classList.remove('scale-95'), 150);
+            });
+        });
+
+        // RSVP button toggle animation
+        const rsvpBtn = document.querySelector('button:contains("Count Me In")');
+        if (rsvpBtn) {
+            rsvpBtn.addEventListener('click', function() {
+                this.innerText = "You're In! ✨";
+                this.classList.add('bg-on-tertiary-container', 'text-tertiary');
+            });
+        }
+    </script>
+</body></html>
